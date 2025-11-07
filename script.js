@@ -2,10 +2,8 @@ const list = document.getElementById('todo-list')
 const itemCountSpan = document.getElementById('item-count')
 const uncheckedCountSpan = document.getElementById('unchecked-count')
 
-// Структура для зберігання справ
 let todos = []
 
-// Завантаження даних з LocalStorage при запуску
 function loadTodos() {
     const savedTodos = localStorage.getItem('todos')
     if (savedTodos) {
@@ -15,7 +13,6 @@ function loadTodos() {
     }
 }
 
-// Збереження даних в LocalStorage
 function saveTodos() {
     localStorage.setItem('todos', JSON.stringify(todos))
 }
